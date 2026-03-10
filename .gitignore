@@ -1,0 +1,5 @@
+__pycache__/
+*.pt
+*.mov
+*.mp4
+frames_data.json
